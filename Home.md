@@ -1,2 +1,2 @@
 NDN REVOKE Protocol:
-- [Data Naming](https://github.com/siwei-yuan/ndnrevoke/wiki/Data-Naming)
+- [Data Naming](https://github.com/UCLA-IRL/ndnrevoke/wiki/Data-Naming)
